@@ -46,7 +46,7 @@ export const LEVEL_SPECS = [
     knot: 0.7,
     open: 2,
     minSteps: 30,
-    time: 100,
+    time: 60,
     reward: 100,
   },
   {
@@ -62,7 +62,7 @@ export const LEVEL_SPECS = [
     knot: 0.85,
     open: 1,
     minSteps: 50,
-    time: 140,
+    time: 60,
     reward: 200,
   },
 ];
