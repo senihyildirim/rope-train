@@ -8,7 +8,10 @@ wagons may drive into the tunnel of its colour. Crates, other trains and
 wagons of other colours are in the way; dragging back over the train backs it
 up the way it came. Get every train into its tunnel before the clock runs out.
 
-Three levels: Easy, Medium and Hard. The clock starts with the first drag.
+**Play:** https://senihyildirim.github.io/rope-train/
+
+Three levels: Easy, Medium and Hard, 60 seconds each. The clock starts with the
+first drag.
 
 ## Run locally
 
